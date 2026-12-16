@@ -1,21 +1,12 @@
 {
-  "dateKey": "2026-12-14",
-  "chapter": 14,
-  "verse": 26,
-  "reference": "Proverbs 14:26",
+  "dateKey": "2026-12-15",
+  "chapter": 15,
+  "verse": 1,
+  "reference": "Proverbs 15:1",
   "version": "NLT",
-  "text": "Those who fear the Lord are secure; he will be a refuge for their children.",
+  "text": "A gentle answer deflects anger, but harsh words make tempers flare.",
   "source": "https://api.nlt.to/",
   "upcoming": [
-    {
-      "dateKey": "2026-12-15",
-      "chapter": 15,
-      "verse": 1,
-      "reference": "Proverbs 15:1",
-      "version": "NLT",
-      "text": "A gentle answer deflects anger, but harsh words make tempers flare.",
-      "source": "https://api.nlt.to/"
-    },
     {
       "dateKey": "2026-12-16",
       "chapter": 16,
@@ -23,6 +14,15 @@
       "reference": "Proverbs 16:3",
       "version": "NLT",
       "text": "Commit your actions to the Lord, and your plans will succeed.",
+      "source": "https://api.nlt.to/"
+    },
+    {
+      "dateKey": "2026-12-17",
+      "chapter": 17,
+      "verse": 17,
+      "reference": "Proverbs 17:17",
+      "version": "NLT",
+      "text": "A friend is always loyal, and a brother is born to help in time of need.",
       "source": "https://api.nlt.to/"
     }
   ]
